@@ -823,3 +823,8 @@ otherwise in default state."
 
 ;; Typescript
 (use-package typescript-mode)
+
+;; CMake
+(use-package cmake-ts-mode
+  :straight (:type built-in)
+  :mode "\\CMakeLists.txt\\'")
